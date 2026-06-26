@@ -1,0 +1,64 @@
+.movie-card {
+  display: flex;
+  gap: 1.25rem;
+  background-color: #6be476;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 1.25rem;
+  max-width: 640px;
+  width: 100%;
+}
+
+.movie-card__image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.movie-card__image--highlight {
+  border: 4px solid #eab308;
+}
+
+.movie-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+.movie-card__details p {
+  margin: 0;
+}
+
+.movie-card__genres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.genre-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.genre-tag {
+  background-color: #f8b4a6;
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.85rem;
+}
+
+.imdb-votes--highlight {
+  display: inline-block;
+  border: 2px solid #7e22ce;
+  border-radius: 4px;
+  padding: 0.15rem 0.4rem;
+}
